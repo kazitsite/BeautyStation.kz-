@@ -1,0 +1,2 @@
+# BeautyStation.kz-
+Магазин Косметики
